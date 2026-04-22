@@ -1,0 +1,345 @@
+{
+  "heroData": [
+    {
+      "id": "slide-1",
+      "type": "video",
+      "image": "https://static.nike.com/a/images/f_auto,cs_srgb/w_1920,c_limit/06e86250-eae1-436e-bdcb-07a9e93db779/image.png",
+      "video": "/videos/nike-1.mp4",
+      "subtitle": "Nike Football",
+      "title": "NOW PLAYING",
+      "body": "Built for the next generation of football stars.",
+      "cta": [
+        {
+          "text": "Shop",
+          "link": "https://www.nike.com/vn/w/national-team-av9de"
+        }
+      ]
+    },
+    {
+      "id": "slide-2",
+      "type": "image",
+      "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/w_2545,c_limit/4c5325b3-c8a9-43c6-a6d3-35fbe15978c4/nike-just-do-it.jpg",
+      "subtitle": "Pegasus 41",
+      "title": "FULL HORSEPOWER",
+      "body": "The power of full-length, curved Air Zoom is coming to Pegasus 41.",
+      "cta": [
+        {
+          "text": "Shop",
+          "link": "https://www.nike.com/vn/w/pegasus-41-1j11m"
+        },
+        {
+          "text": "Learn More",
+          "link": "https://www.nike.com/vn/a/pegasus-41-release-date"
+        }
+      ]
+    },
+    {
+      "id": "slide-3",
+      "type": "video",
+      "image": "https://static.nike.com/a/images/f_auto,cs_srgb/w_1920,c_limit/7fc0de94-395d-40b2-baAA-bd6dca186120/image.jpg",
+      "video": "/videos/nike-2.mp4",
+      "subtitle": "Nike Training",
+      "title": "TRAIN RIGHT",
+      "body": "Training in the wrong shoes is a crime against your progress. Just do the work in the Free Metcon 7.",
+      "cta": [
+        {
+          "text": "Shop",
+          "link": "https://www.nike.com/vn/w/nike-free-metcon-training-gym-shoes-58jtoz8wycozy7ok"
+        }
+      ]
+    }
+  ],
+  "featuredData": {
+    "title": "Featured",
+    "items": [
+      {
+        "id": "feat-1",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1205,c_limit/81b045ad-4caf-4c38-8fcc-7fffd64b6175/image.png",
+        "subtitle": "ACG Pegasus Trail",
+        "title": "All-Terrain Horsepower",
+        "body": "Wreak havoc on every surface.",
+        "ctaText": "Shop",
+        "link": "https://www.nike.com/vn/w/acg-nike-pegasus-trail-shoes-93bsdzwmrozy7ok"
+      },
+      {
+        "id": "feat-2",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1205,c_limit/b0710385-6484-412b-b91f-8f2ef4872044/nike-just-do-it.png",
+        "subtitle": "Nike Air Max 95 x LEGO® Collection",
+        "title": "Build Your Own Style",
+        "body": "The classic AM95 meets the iconic brickset.",
+        "ctaText": "Shop the Brickset",
+        "link": "https://www.nike.com/vn/w/nike-lego-collection-58jr"
+      }
+    ]
+  },
+  "trendingData": {
+    "title": "Trending",
+    "items": [
+      {
+        "id": "trend-1",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_609,c_limit/95b493fc-f114-4232-85f0-835505975b7e/image.png",
+        "subtitle": "ACG Zegama Trail",
+        "title": "Wildly Comfortable",
+        "ctaText": "Notify Me",
+        "link": "https://www.nike.com/vn/w/acg-nike-zegama-shoes-93bsdzmr31zy7ok"
+      },
+      {
+        "id": "trend-2",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_609,c_limit/e0eca42d-f5c7-470f-bafb-b358af045cca/image.png",
+        "subtitle": "Ja 3",
+        "title": "It's Showtime",
+        "ctaText": "Shop",
+        "link": "https://www.nike.com/vn/w/ja-morant-4m5h1"
+      },
+      {
+        "id": "trend-3",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_609,c_limit/4afd94c6-a129-4c47-b77d-8bdbe0f07b75/nike-just-do-it.png",
+        "subtitle": "Trail-Tested. Race-Ready.",
+        "title": "The All Conditions Racing Department",
+        "ctaText": "Explore",
+        "link": "https://www.nike.com/vn/acg"
+      }
+    ]
+  },
+  "shopBySport": {
+    "title": "Shop by Sport",
+    "items": [
+      {
+        "id": "sport-1",
+        "title": "Running",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/1f6dcd2f-749b-412d-938b-abac8e505a10/nike-just-do-it.png",
+        "link": "https://www.nike.com/vn/w/running-37v7j"
+      },
+      {
+        "id": "sport-2",
+        "title": "Football",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/368d2569-c08f-48cf-b389-83d6fc4769be/nike-just-do-it.jpg",
+        "link": "https://www.nike.com/vn/w/football-1gdj0"
+      },
+      {
+        "id": "sport-3",
+        "title": "Basketball",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/a6e005d8-11ca-4684-895e-2a6c9116ea43/nike-just-do-it.png",
+        "link": "https://www.nike.com/vn/w/basketball-3glsm"
+      },
+      {
+        "id": "sport-4",
+        "title": "Gym & Training",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/edf91243-2922-4f9e-95e4-df7f45d38f0b/nike-just-do-it.png",
+        "link": "https://www.nike.com/vn/w/training-gym-58jto"
+      },
+      {
+        "id": "sport-5",
+        "title": "Yoga",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/97703c04-744f-415d-934a-0ea52d4cbb25/nike-just-do-it.png",
+        "link": "https://www.nike.com/vn/w/yoga-anrlj"
+      },
+      {
+        "id": "sport-6",
+        "title": "Golf",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/58dec261-ad6b-45e2-bf32-109d1698b579/nike-just-do-it.jpg",
+        "link": "https://www.nike.com/vn/w/golf-23q9w"
+      },
+      {
+        "id": "sport-7",
+        "title": "Tennis",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/d9574338-a90b-4aeb-a88a-240860d6c91f/nike-just-do-it.jpg",
+        "link": "https://www.nike.com/vn/w/tennis-ed1q"
+      },
+      {
+        "id": "sport-8",
+        "title": "Skateboarding",
+        "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_709,c_limit/1235a29e-b218-407f-a552-99b093fc723e/nike-just-do-it.png",
+        "link": "https://www.nike.com/vn/w/skateboarding-8mfrf"
+      }
+    ]
+  },
+  "spotlightData": {
+    "title": "SPOTLIGHT",
+    "description": "Classic silhouettes and cutting-edge innovation to build your game from the ground up.",
+    "items": [
+      {
+        "id": "spot-1",
+        "title": "Air Jordan 1 Low",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/9de56110-9532-4b30-baa2-c4d4655621df/image.png",
+        "link": "https://www.nike.com/vn/w/jordan-1-low-top-shoes-7hf8ezaj85gzy7ok"
+      },
+      {
+        "id": "spot-2",
+        "title": "Dunk",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/b32a2f7c-0faf-495f-9b1a-7a791d511297/image.png",
+        "link": "https://www.nike.com/vn/w/dunk-shoes-90aohzy7ok"
+      },
+      {
+        "id": "spot-3",
+        "title": "Air Force 1",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/69f10b28-b90e-4d01-86c2-cbe744e93e9f/image.png",
+        "link": "https://www.nike.com/vn/w/air-force-1-shoes-5sj3yzy7ok"
+      },
+      {
+        "id": "spot-4",
+        "title": "Vomero Plus",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/570e1d92-9a25-4437-8fc5-a63065e8bbb5/image.png",
+        "link": "https://www.nike.com/vn/w/nike-vomero-plus-shoes-5hcdzy7ok"
+      },
+      {
+        "id": "spot-5",
+        "title": "Pegasus Premium",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/5a6f0784-1e78-4c6a-9a57-45fd4bcb90b6/image.png",
+        "link": "https://www.nike.com/vn/w/nike-pegasus-premium-shoes-5davmzy7ok"
+      },
+      {
+        "id": "spot-6",
+        "title": "24.7 Collection",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/2e967c46-235c-4705-8247-2187fa4a1a2e/image.png",
+        "link": "https://www.nike.com/vn/w/247-collection-asi8j"
+      },
+      {
+        "id": "spot-7",
+        "title": "Tennis Apparel",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/37046247-2d5b-4c76-a530-d7559e64c01a/image.png",
+        "link": "https://www.nike.com/vn/w/tennis-ed1q"
+      },
+      {
+        "id": "spot-8",
+        "title": "Vaporfly",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/48ba5398-a354-48ad-b19e-9e7056bfabff/image.png",
+        "link": "https://www.nike.com/vn/w/nike-vaporfly-shoes-5mvs0zy7ok"
+      },
+      {
+        "id": "spot-9",
+        "title": "Sabrina",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/eb8e59ae-176e-4cbc-afd7-3fb8ad00f75d/image.png",
+        "link": "https://www.nike.com/vn/w/sabrina-ionescu-shoes-2h3kpzy7ok"
+      },
+      {
+        "id": "spot-10",
+        "title": "Cortez",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/d5fd04cc-9c96-495d-ae67-d267d8fec001/image.png",
+        "link": "https://www.nike.com/vn/w/cortez-shoes-byfxzy7ok"
+      },
+      {
+        "id": "spot-11",
+        "title": "Metcon10",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/57d95623-ba52-41f6-a84b-1aa5b5c9cc02/image.png",
+        "link": "https://www.nike.com/vn/w/metcon-shoes-3yxqszy7ok"
+      },
+      {
+        "id": "spot-12",
+        "title": "NBA Jerseys",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/d4902a42-5c8a-44c7-a791-f2165f01cb6f/image.png",
+        "link": "https://www.nike.com/vn/w/nba-teams-1vofi"
+      },
+      {
+        "id": "spot-13",
+        "title": "Shox",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/4e2444f5-000d-41e8-addd-9e2157d9ab94/image.png",
+        "link": "https://www.nike.com/vn/w/shox-shoes-7e8jqzy7ok"
+      },
+      {
+        "id": "spot-14",
+        "title": "Air Max DN",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/9879b7ec-e73f-46c7-97c8-7f8c7b93b6e0/image.png",
+        "link": "https://www.nike.com/vn/w/air-max-dn-shoes-5ufejzy7ok"
+      },
+      {
+        "id": "spot-15",
+        "title": "Zoomfly 6",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/aa2ddfd4-b9b4-4540-a747-1ad353c51f7d/image.png",
+        "link": "https://www.nike.com/vn/w/nike-zoom-fly-shoes-7oc5azy7ok"
+      },
+      {
+        "id": "spot-16",
+        "title": "Graphic Tees",
+        "image": "https://static.nike.com/a/images/w_144,c_limit/4223eeb4-beec-4117-8454-2f229277258f/image.png",
+        "link": "https://www.nike.com/vn/w/graphic-tees-a5cbi"
+      }
+    ]
+  },
+  "freshTonesData": {
+    "title": "Fresh Tones for Fresh Starts",
+    "viewAllHref": "/vn/w/fresh-tones-road-running-shoes",
+    "items": [
+      {
+        "id": "fresh-1",
+        "title": "Nike Vomero 18",
+        "subtitle": "Women's Road Running Shoes",
+        "price": 4259000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/0ed1f0f2-8fad-408b-a0ea-8d4d66c2c467/W+NIKE+VOMERO+18.png",
+        "pdpUrl": "https://www.nike.com/vn/t/vomero-18-road-running-shoes-Vn57Nq/HM6804-300"
+      },
+      {
+        "id": "fresh-2",
+        "title": "Nike Pro",
+        "subtitle": "Women's Full-Zip Training Top",
+        "price": 1579000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d73f1005-5345-4fe4-91ff-84a6b3f320c0/AS+W+NP+DF+SMLS+FZ+MIDLAYER.png",
+        "pdpUrl": "https://www.nike.com/vn/t/pro-training-top-SEeHCwlA/IO4467-006"
+      },
+      {
+        "id": "fresh-3",
+        "title": "Nike Metcon 10",
+        "subtitle": "Women's Workout Shoes",
+        "price": 4409000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/712eec46-7eab-4e97-89d3-93a320ed78b9/W+NIKE+METCON+10.png",
+        "pdpUrl": "https://www.nike.com/vn/t/metcon-10-workout-shoes-EwZFrS5O/HQ2620-301"
+      },
+      {
+        "id": "fresh-4",
+        "title": "Nike Heritage",
+        "subtitle": "Cross-Body Bag 2.0 (4L)",
+        "price": 769000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/cea9cc5f-ef2a-4b57-85d8-bced4c843521/NK+HERITAGE+CROSSBODY+2.0.png",
+        "pdpUrl": "https://www.nike.com/vn/t/heritage-cross-body-bag-2-sw5n3wXm/IB4378-006"
+      },
+      {
+        "id": "fresh-5",
+        "title": "Nike Pegasus Premium",
+        "subtitle": "Women's Road Running Shoes",
+        "price": 6179000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3940a722-2c80-40b3-af96-291255773955/W+NIKE+PEGASUS+PREMIUM.png",
+        "pdpUrl": "https://www.nike.com/vn/t/pegasus-road-running-shoes-9XMSK0/HQ2593-113"
+      },
+      {
+        "id": "fresh-6",
+        "title": "Nike Pegasus Plus",
+        "subtitle": "Women's Road Running Shoes",
+        "price": 5279000,
+        "image": "https://static.nike.com/a/images/t_default/df3e40a0-81f0-4280-8593-db1d5ec78f08/W+PEGASUS+PLUS.png",
+        "pdpUrl": "https://www.nike.com/vn/t/pegasus-plus-road-running-shoes-DW06JM/FQ7261-113"
+      },
+      {
+        "id": "fresh-7",
+        "title": "Nike Vomero Plus",
+        "subtitle": "Women's Road Running Shoes",
+        "price": 4849000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/91bb0b9f-b640-44d2-9d0a-ec3b9aed1b88/W+NIKE+VOMERO+PLUS.png",
+        "pdpUrl": "https://www.nike.com/vn/t/vomero-plus-road-running-shoes-Sc1x6ZpY/HV8154-503"
+      },
+      {
+        "id": "fresh-8",
+        "title": "Nike Journey Run",
+        "subtitle": "Men's Road Running Shoes",
+        "price": 2649000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/0c7412b3-192d-4234-bb70-7aba0f3cbb8c/NIKE+JOURNEY+RUN.png",
+        "pdpUrl": "https://www.nike.com/vn/t/journey-run-road-running-shoes-Q5kF8v/FN0228-111"
+      },
+      {
+        "id": "fresh-9",
+        "title": "Nike Structure Plus",
+        "subtitle": "Men's Road Running Shoes",
+        "price": 4699000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d849d676-5f95-4822-8b04-eeea82e5fba0/NIKE+STRUCTURE+PLUS.png",
+        "pdpUrl": "https://www.nike.com/vn/t/nike-structure-plus-bU4cV52D/HQ3048-400"
+      },
+      {
+        "id": "fresh-10",
+        "title": "Nike Metcon 10",
+        "subtitle": "Men's Workout Shoes",
+        "price": 4409000,
+        "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1702a983-6b84-4b40-84ba-b82f9610bcd0/M+NIKE+METCON+10.png",
+        "pdpUrl": "https://www.nike.com/vn/t/metcon-10-workout-shoes-bQZc6hPl/HJ1875-008"
+      }
+    ]
+  }
+}

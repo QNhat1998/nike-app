@@ -1,0 +1,322 @@
+{
+  "promoData": {
+    "title": "Free Standard Delivery & 30-Day Free Returns",
+    "links": [
+      {
+        "text": "Join Now",
+        "url": "#"
+      },
+      {
+        "text": "View Details",
+        "url": "#"
+      }
+    ]
+  },
+  "megaMenuData": {
+    "sections": [
+      {
+        "title": "Featured",
+        "items": [
+          { "label": "Upcoming Drops", "href": "https://www.nike.com/vn/w/new-upcoming-drops-k0gk" },
+          { "label": "New Arrivals", "href": "https://www.nike.com/vn/w/new-3n82y" },
+          { "label": "Bestsellers", "href": "https://www.nike.com/vn/w/best-76m50" },
+          { "label": "SNKRS Launch Calendar", "href": "https://www.nike.com/sg/launch" },
+          { "label": "Customise with Nike By You", "href": "https://www.nike.com/sg/nike-by-you" },
+          { "label": "Jordan", "href": "https://www.nike.com/vn/jordan" },
+          { "label": "Kobe Bryant", "href": "https://www.nike.com/sg/w/kobe-pgd6" },
+          { "label": "LeBron James", "href": "https://www.nike.com/vn/basketball/lebron-james" },
+          { "label": "National Team Kits", "href": "https://www.nike.com/vn/w/national-team-av9de" }
+        ]
+      },
+      {
+        "title": "Trending",
+        "items": [
+          { "label": "Just Do the Work", "href": "https://www.nike.com/vn/w/nike-training-gym-58jtoz7yfb" },
+          { "label": "More Colours, More Running", "href": "https://www.nike.com/vn/w/running-shoes-1sytgz37v7jz7gee1z8nexhzy7ok" },
+          { "label": "What's Trending", "href": "https://www.nike.com/vn/w/trending-now-5fpm9" },
+          { "label": "24.7 Collection", "href": "https://www.nike.com/vn/w/247-collection-asi8j" },
+          { "label": "Colours of the Season", "href": "https://www.nike.com/sg/w/fresh-colors-a499l" },
+          { "label": "Retro Running", "href": "https://www.nike.com/vn/w/retro-running-8kemk" },
+          { "label": "Running Shoe Finder", "href": "https://www.nike.com/sg/running-shoe-finder?cp=13308598815_brom_" },
+          { "label": "Nike Mind", "href": "https://www.nike.com/sg/w/mind-game-avw" }
+        ]
+      },
+      {
+        "title": "Shop Icons",
+        "items": [
+          { "label": "Lifestyle", "href": "https://www.nike.com/sg/sportswear" },
+          { "label": "Air Force 1", "href": "https://www.nike.com/vn/w/air-force-1-shoes-5sj3yzy7ok" },
+          { "label": "Air Jordan 1", "href": "https://www.nike.com/vn/w/jordan-1-shoes-aj85gzy7ok" },
+          { "label": "Air Max", "href": "https://www.nike.com/vn/w/air-max-shoes-a6d8hzy7ok" },
+          { "label": "Dunk", "href": "https://www.nike.com/vn/w/dunk-shoes-90aohzy7ok" },
+          { "label": "Cortez", "href": "https://www.nike.com/vn/w/cortez-shoes-byfxzy7ok" },
+          { "label": "Blazer", "href": "https://www.nike.com/vn/w/blazer-shoes-9gw3azy7ok" },
+          { "label": "Pegasus", "href": "https://www.nike.com/vn/w/pegasus-shoes-8nexhzy7ok" },
+          { "label": "Vomero", "href": "https://www.nike.com/vn/w/zoom-vomero-shoes-7gee1zy7ok" }
+        ]
+      },
+      {
+        "title": "Shop By Sport",
+        "items": [
+          { "label": "Running", "href": "https://www.nike.com/vn/running" },
+          { "label": "Basketball", "href": "https://www.nike.com/vn/basketball" },
+          { "label": "Football", "href": "https://www.nike.com/vn/football" },
+          { "label": "Golf", "href": "https://www.nike.com/vn/w/golf-23q9w" },
+          { "label": "Tennis & Pickleball", "href": "https://www.nike.com/vn/tennis" },
+          { "label": "Gym & Training", "href": "https://www.nike.com/vn/training" },
+          { "label": "Yoga", "href": "https://www.nike.com/vn/w/yoga-anrlj" },
+          { "label": "Skateboarding", "href": "https://www.nike.com/vn/skateboarding" },
+          { "label": "Trail Running", "href": "https://www.nike.com/vn/w/trail-running-75jcn" },
+          { "label": "All Conditions Gear", "href": "https://www.nike.com/vn/acg" }
+        ]
+      }
+    ]
+  },
+  "menMenuData": {
+    "sections": [
+      {
+        "title": "Featured",
+        "items": [
+          { "label": "New Arrivals", "href": "#" },
+          { "label": "Bestsellers", "href": "#" },
+          { "label": "Shop All Sale", "href": "#" },
+          { "label": "All Conditions Gear", "href": "#" }
+        ]
+      },
+      {
+        "title": "Shoes",
+        "items": [
+          { "label": "All Shoes", "href": "#" },
+          { "label": "Lifestyle", "href": "#" },
+          { "label": "Jordan", "href": "#" },
+          { "label": "Running", "href": "#" },
+          { "label": "Football", "href": "#" },
+          { "label": "Basketball", "href": "#" },
+          { "label": "Gym & Training", "href": "#" },
+          { "label": "Tennis", "href": "#" },
+          { "label": "Skateboarding", "href": "#" },
+          { "label": "Sandals & Slides", "href": "#" },
+          { "label": "Nike By You", "href": "#" },
+          { "label": "Trail Running", "href": "#" }
+        ]
+      },
+      {
+        "title": "Clothing",
+        "items": [
+          { "label": "All Clothing", "href": "#" },
+          { "label": "Tops & T-Shirts", "href": "#" },
+          { "label": "Shorts", "href": "#" },
+          { "label": "Pants & Leggings", "href": "#" },
+          { "label": "Hoodies & Sweatshirts", "href": "#" },
+          { "label": "Jackets & Gilets", "href": "#" },
+          { "label": "Jerseys & Kits", "href": "#" },
+          { "label": "Jordan", "href": "#" },
+          { "label": "All Conditions Gear", "href": "#" }
+        ]
+      },
+      {
+        "title": "Shop By Sport",
+        "items": [
+          { "label": "Running", "href": "#" },
+          { "label": "Basketball", "href": "#" },
+          { "label": "Football", "href": "#" },
+          { "label": "Golf", "href": "#" },
+          { "label": "Tennis & Pickleball", "href": "#" },
+          { "label": "Gym & Training", "href": "#" },
+          { "label": "Yoga", "href": "#" },
+          { "label": "Skateboarding", "href": "#" },
+          { "label": "Trail Running", "href": "#" }
+        ]
+      },
+      {
+        "title": "Accessories & Equipment",
+        "items": [
+          { "label": "All Accessories & Equipment", "href": "#" },
+          { "label": "Bags & Backpacks", "href": "#" },
+          { "label": "Socks", "href": "#" },
+          { "label": "Hats & Headwear", "href": "#" }
+        ]
+      }
+    ]
+  },
+  "womenMenuData": {
+    "sections": [
+      {
+        "title": "Featured",
+        "items": [
+          { "label": "New Arrivals", "href": "#" },
+          { "label": "Bestsellers", "href": "#" },
+          { "label": "Shop All Sale", "href": "#" },
+          { "label": "All Conditions Gear", "href": "#" }
+        ]
+      },
+      {
+        "title": "Shoes",
+        "items": [
+          { "label": "All Shoes", "href": "#" },
+          { "label": "Lifestyle", "href": "#" },
+          { "label": "Jordan", "href": "#" },
+          { "label": "Running", "href": "#" },
+          { "label": "Gym & Training", "href": "#" },
+          { "label": "Tennis", "href": "#" },
+          { "label": "Football", "href": "#" },
+          { "label": "Basketball", "href": "#" },
+          { "label": "Sandals & Slides", "href": "#" },
+          { "label": "Nike By You", "href": "#" },
+          { "label": "Trail Running", "href": "#" }
+        ]
+      },
+      {
+        "title": "Clothing",
+        "items": [
+          { "label": "All Clothing", "href": "#" },
+          { "label": "Performance Essentials", "href": "#" },
+          { "label": "Tops & T-Shirts", "href": "#" },
+          { "label": "Sports Bras", "href": "#" },
+          { "label": "Pants & Leggings", "href": "#" },
+          { "label": "Shorts", "href": "#" },
+          { "label": "Hoodies & Sweatshirts", "href": "#" },
+          { "label": "Jackets & Gilets", "href": "#" },
+          { "label": "Skirts & Dresses", "href": "#" },
+          { "label": "Modest Wear", "href": "#" },
+          { "label": "Nike Maternity", "href": "#" },
+          { "label": "Plus Size", "href": "#" },
+          { "label": "All Conditions Gear", "href": "#" }
+        ]
+      },
+      {
+        "title": "Shop By Sport",
+        "items": [
+          { "label": "Yoga", "href": "#" },
+          { "label": "Running", "href": "#" },
+          { "label": "Gym & Training", "href": "#" },
+          { "label": "Basketball", "href": "#" },
+          { "label": "Tennis & Pickleball", "href": "#" },
+          { "label": "Golf", "href": "#" },
+          { "label": "Football", "href": "#" },
+          { "label": "Skateboarding", "href": "#" },
+          { "label": "Trail Running", "href": "#" }
+        ]
+      },
+      {
+        "title": "Accessories & Equipment",
+        "items": [
+          { "label": "All Accessories & Equipment", "href": "#" },
+          { "label": "Bags & Backpacks", "href": "#" },
+          { "label": "Socks", "href": "#" },
+          { "label": "Hats & Headwear", "href": "#" }
+        ]
+      }
+    ]
+  },
+  "kidsMenuData": {
+    "sections": [
+      {
+        "title": "Featured",
+        "items": [
+          { "label": "New Arrivals", "href": "#" },
+          { "label": "Bestsellers", "href": "#" },
+          { "label": "Back to School", "href": "#" },
+          { "label": "Sport Gear", "href": "#" },
+          { "label": "Lifestyle Looks", "href": "#" }
+        ]
+      },
+      {
+        "title": "Shoes",
+        "items": [
+          { "label": "All Shoes", "href": "#" },
+          { "label": "Lifestyle", "href": "#" },
+          { "label": "Jordan", "href": "#" },
+          { "label": "Football", "href": "#" },
+          { "label": "Running", "href": "#" },
+          { "label": "Basketball", "href": "#" }
+        ]
+      },
+      {
+        "title": "Clothing",
+        "items": [
+          { "label": "All Clothing", "href": "#" },
+          { "label": "Tops & T-Shirts", "href": "#" },
+          { "label": "Sport Bras", "href": "#" },
+          { "label": "Hoodies & Sweatshirts", "href": "#" },
+          { "label": "Pants & Leggings", "href": "#" },
+          { "label": "Shorts", "href": "#" },
+          { "label": "Jackets & Gilets", "href": "#" },
+          { "label": "All Conditions Gear", "href": "#" }
+        ]
+      },
+      {
+        "title": "Kids By Age",
+        "items": [
+          { "label": "Older Kids (7 - 14 years)", "href": "#" },
+          { "label": "Younger Kids (4 - 7 years)", "href": "#" },
+          { "label": "Babies & Toddlers (0 - 4 years)", "href": "#" }
+        ],
+        "hasSubSection": true,
+        "subTitle": "Shop By Sport",
+        "subItems": [
+          { "label": "Football", "href": "#" },
+          { "label": "Running", "href": "#" },
+          { "label": "Basketball", "href": "#" },
+          { "label": "Gym & Training", "href": "#" },
+          { "label": "Trail Running", "href": "#" }
+        ]
+      },
+      {
+        "title": "Accessories & Equipment",
+        "items": [
+          { "label": "All Accessories & Equipment", "href": "#" },
+          { "label": "Bags & Backpacks", "href": "#" },
+          { "label": "Socks", "href": "#" },
+          { "label": "Hats & Headwear", "href": "#" }
+        ]
+      }
+    ]
+  },
+  "saleMenuData": {
+    "sections": [
+      {
+        "title": "Sale & Offers",
+        "items": [
+          { "label": "Shop All Sale", "href": "#" },
+          { "label": "Bestsellers", "href": "#" },
+          { "label": "Last Chance", "href": "#" }
+        ]
+      },
+      {
+        "title": "Men's Sale",
+        "items": [
+          { "label": "Shoes", "href": "#" },
+          { "label": "Clothing", "href": "#" },
+          { "label": "Accessories & Equipment", "href": "#" }
+        ]
+      },
+      {
+        "title": "Women's Sale",
+        "items": [
+          { "label": "Shoes", "href": "#" },
+          { "label": "Clothing", "href": "#" },
+          { "label": "Accessories & Equipment", "href": "#" }
+        ]
+      },
+      {
+        "title": "Kids' Sale",
+        "items": [
+          { "label": "Shoes", "href": "#" },
+          { "label": "Clothing", "href": "#" },
+          { "label": "Accessories & Equipment", "href": "#" }
+        ]
+      },
+      {
+        "title": "Shop By Sports",
+        "items": [
+          { "label": "Football", "href": "#" },
+          { "label": "Running", "href": "#" },
+          { "label": "Basketball", "href": "#" },
+          { "label": "Gym & Training", "href": "#" },
+          { "label": "Tennis", "href": "#" }
+        ]
+      }
+    ]
+  }
+}

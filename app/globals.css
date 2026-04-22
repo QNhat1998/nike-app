@@ -1,26 +1,208 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@font-face {
+  font-family: "Sekuya";
+  src: url("/fonts/Sekuya-Regular.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
 }
+
+@font-face {
+  font-family: "Helvetica Now Text";
+  src: url("/fonts/HelveticaNowText-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Now Text Medium";
+  src: url("/fonts/helvetica-now-text-medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Now Display Medium";
+  src: url("/fonts/HelveticaNowDisplay-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-nike-display:
+    var(--font-sekuya), "Helvetica Now Text Medium", Helvetica, Arial,
+    sans-serif;
+  --font-nike-heading:
+    "Helvetica Now Display Medium", Helvetica, Arial, sans-serif;
+  --font-nike-body-medium:
+    "Helvetica Now Text Medium", Helvetica, Arial, sans-serif;
+  --font-nike-body: "Helvetica Now Text", Helvetica, Arial, sans-serif;
+
+  --font-sans: var(--font-nike-body);
+  --font-display: var(--font-nike-display);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: 8px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+  --shadow-none: none;
+
+  --color-nike-black: #111111;
+  --color-nike-white: #ffffff;
+  --spacing-space-1: 4px;
+  --spacing-space-2: 8px;
+  --spacing-space-3: 12px;
+  --spacing-space-4: 16px;
+  --spacing-space-5: 20px;
+  --spacing-space-6: 24px;
+  --spacing-space-7: 32px;
+  --spacing-space-8: 48px;
+  --spacing-space-9: 64px;
+  --spacing-space-10: 80px;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--accordion-panel-height);
+    }
+  }
+  @keyframes accordion-up {
+    from {
+      height: var(--accordion-panel-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  --font-sekuya: "Sekuya", sans-serif;
+  --background: #ffffff;
+  --foreground: #111111;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #111111;
+  --muted: #f5f5f5;
+  --muted-foreground: #707072;
+  --accent: #e5e5e5;
+  --accent-foreground: #111111;
+  --destructive: #d30005;
+  --destructive-foreground: #ffffff;
+  --border: #cacacb;
+  --input: #f5f5f5;
+  --ring: #275dc5;
+  --radius: 30px;
+}
+
+.dark {
+  --background: #111111;
+  --foreground: #ffffff;
+  --card: #1f1f21;
+  --card-foreground: #ffffff;
+  --popover: #1f1f21;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #111111;
+  --secondary: #28282a;
+  --secondary-foreground: #ffffff;
+  --muted: #28282a;
+  --muted-foreground: #9e9ea0;
+  --accent: #39393b;
+  --accent-foreground: #ffffff;
+  --destructive: #ee0005;
+  --destructive-foreground: #ffffff;
+  --border: #4b4b4d;
+  --input: #28282a;
+  --ring: #1190ff;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom Utilities - Forced override for Nike Layout */
+.container-nike {
+  width: 100%;
+  max-width: 1920px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--spacing-space-6) !important;
+  padding-right: var(--spacing-space-6) !important;
+}
+
+@media (min-width: 1024px) {
+  .container-nike {
+    padding-left: var(--spacing-space-8) !important;
+    padding-right: var(--spacing-space-8) !important;
+  }
+}
+
+@layer utilities {
+  .nike-display {
+    font-family: var(--font-nike-display);
+    line-height: 0.9;
+    text-transform: uppercase;
+  }
+  .nike-heading {
+    font-family: var(--font-nike-heading);
+    font-weight: 500;
+  }
+  .nike-body-medium {
+    font-family: var(--font-nike-body-medium);
+    font-weight: 500;
+  }
+  .nike-body {
+    font-family: var(--font-nike-body);
+    font-weight: 400;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
 }

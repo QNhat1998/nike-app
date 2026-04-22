@@ -1,0 +1,76 @@
+{
+  "men": {
+    "hero": [
+      {
+        "id": "men-hero-1",
+        "type": "video",
+        "image": "https://static.nike.com/a/images/f_auto,cs_srgb/w_1920,c_limit/d2793132-8406-4076-aba9-d7559e64c01a/image.png",
+        "video": "/videos/nike-1.mp4",
+        "subtitle": "Pegasus 42",
+        "title": "FULL HORSEPOWER",
+        "body": "Same workhorse. New wings. Pegasus 42. Feel the power of full-length, curved Air Zoom.",
+        "cta": [{ "text": "Shop", "link": "/men" }]
+      }
+    ],
+    "featured": {
+      "title": "Featured",
+      "items": [
+        {
+          "id": "m-feat-1",
+          "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1205,c_limit/81b045ad-4caf-4c38-8fcc-7fffd64b6175/image.png",
+          "title": "ACG Pegasus Trail",
+          "subtitle": "All-Terrain Horsepower",
+          "body": "Wreak havoc on every surface.",
+          "ctaText": "Shop",
+          "link": "/men"
+        },
+        {
+          "id": "m-feat-2",
+          "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1205,c_limit/7y57x4y5/image.png",
+          "title": "LeBron XXIII Elite",
+          "subtitle": "'HURT FEELINGS'",
+          "body": "The latest from King James.",
+          "ctaText": "Shop",
+          "link": "/men"
+        }
+      ]
+    }
+  },
+  "women": {
+    "hero": [
+      {
+        "id": "women-hero-1",
+        "type": "video",
+        "image": "https://static.nike.com/a/images/f_auto,cs_srgb/w_1920,c_limit/5e1x65e1/image.png",
+        "video": "/videos/nike-2.mp4",
+        "subtitle": "Pegasus 42",
+        "title": "FULL HORSEPOWER",
+        "body": "Feel the power of full-length, curved Air Zoom.",
+        "cta": [{ "text": "Shop", "link": "/women" }]
+      }
+    ],
+    "featured": {
+      "title": "Featured",
+      "items": [
+        {
+          "id": "w-feat-1",
+          "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1205,c_limit/astro-1/image.png",
+          "title": "Nike Astrograbber",
+          "subtitle": "Get a Grip",
+          "body": "Classic style meets modern traction.",
+          "ctaText": "Shop",
+          "link": "/women"
+        },
+        {
+          "id": "w-feat-2",
+          "image": "https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1205,c_limit/pink-foam/image.png",
+          "title": "Air Max 95",
+          "subtitle": "'Pink Foam'",
+          "body": "A legend returns in a fresh hue.",
+          "ctaText": "Shop",
+          "link": "/women"
+        }
+      ]
+    }
+  }
+}
